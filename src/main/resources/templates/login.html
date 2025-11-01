@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:th="https://www.thymeleaf.org"
+      xmlns:sec="https://www.thymeleaf.org/thymeleaf-extras-springsecurity3" lang="ru">
+<head>
+    <title>Spring Security Example </title>
+    <link rel="stylesheet" type="text/css" media="all"  th:href="@{/css/main.css}" />
+</head>
+<body>
+
+<form th:action="@{/login}" method="post">
+    <div th:if="${param.error}">
+        Invalid username and password.
+    </div>
+    <div th:if="${param.logout}">
+        You have been logged out.
+    </div>
+    <sec:csrfInput />
+    <div><label>User Name:</label><input type="text" name="username"/></div>
+    <div><label>Password:</label><input type="password" name="password"/></div>
+    <div><input type="submit" value="Sign In"/></div>
+</form>
+</body>
+</html>

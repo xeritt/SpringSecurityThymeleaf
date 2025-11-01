@@ -1,0 +1,4 @@
+server:
+  user:
+    login: user
+    pass: 1
