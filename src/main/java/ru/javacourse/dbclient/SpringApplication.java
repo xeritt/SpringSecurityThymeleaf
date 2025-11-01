@@ -1,4 +1,4 @@
-package ru.javacourse.dbclients;
+package ru.javacourse.dbclient;
 
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 

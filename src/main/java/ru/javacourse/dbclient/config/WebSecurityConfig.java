@@ -1,4 +1,4 @@
-package ru.javacourse.dbclients.config;
+package ru.javacourse.dbclient.config;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;

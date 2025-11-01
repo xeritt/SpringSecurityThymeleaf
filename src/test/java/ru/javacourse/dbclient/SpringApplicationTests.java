@@ -1,4 +1,4 @@
-package ru.javacourse.dbclients;
+package ru.javacourse.dbclient;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

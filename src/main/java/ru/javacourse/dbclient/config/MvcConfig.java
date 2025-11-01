@@ -1,4 +1,4 @@
-package ru.javacourse.dbclients.config;
+package ru.javacourse.dbclient.config;
 
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.servlet.config.annotation.ViewControllerRegistry;
